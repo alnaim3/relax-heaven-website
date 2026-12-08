@@ -331,59 +331,52 @@ export default function Home() {
 
       {/* About */}
 
-      <section className="intro section" id="about">
-        <div className="intro-photo-wrap">
-          <video
-            className="intro-photo"
-            autoPlay
-            muted
-            loop
-            playsInline
-            poster="/images/spa-poster.jpg"
-          >
-            <source src="/new1.mp4" type="video/mp4" />
-            متصفحك لا يدعم تشغيل الفيديو.
-          </video>
+<section className="intro section" id="about">
+  <div className="intro-photo-wrap">
+    <img
+      className="intro-photo"
+      src="/hero-massage.jpg"
+      alt="جلسة مساج واسترخاء في ريلاكس هيفن"
+    />
 
-          <div className="photo-caption">
-            <Flower2 size={22} />
+    <div className="photo-caption">
+      <Flower2 size={22} />
+      <span>
+        لحظات من الهدوء
+        <br />
+        <b>تستحق أن تعيشها</b>
+      </span>
+    </div>
+  </div>
 
-            <span>
-              لحظات من الهدوء
-              <br />
-              <b>تستحق أن تعيشها</b>
-            </span>
-          </div>
-        </div>
+  <div className="intro-copy">
+    <div className="eyebrow">
+      <span />
+      مرحباً بك في ريلاكس هيفن
+    </div>
 
-        <div className="intro-copy">
-          <div className="eyebrow">
-            <span />
-            مرحباً بك في ريلاكس هيفن
-          </div>
+    <h2>
+      لأن راحتك
+      <br />
+      <em>ليست رفاهية.</em>
+    </h2>
 
-          <h2>
-            لأن راحتك
-            <br />
-            <em>ليست رفاهية.</em>
-          </h2>
+    <p>
+      في ريلاكس هيفن، نؤمن أن تخصيص وقت للاسترخاء جزء مهم
+      من العناية بنفسك. لذلك نهتم بتفاصيل التجربة، من اختيار
+      الجلسة المناسبة إلى الأجواء التي تساعدك على الشعور بالراحة.
+    </p>
 
-          <p>
-            في ريلاكس هيفن، نؤمن أن تخصيص وقت للاسترخاء جزء مهم
-            من العناية بنفسك. لذلك نهتم بتفاصيل التجربة، من اختيار
-            الجلسة المناسبة إلى الأجواء التي تساعدك على الشعور بالراحة.
-          </p>
+    <p>
+      اكتشف مجموعة من جلسات المساج المصممة لتناسب احتياجات مختلفة،
+      واختر اللحظة التي تناسبك.
+    </p>
 
-          <p>
-            اكتشف مجموعة من جلسات المساج المصممة لتناسب احتياجات مختلفة،
-            واختر اللحظة التي تناسبك.
-          </p>
-
-          <a href="#services" className="under-link">
-            تعرّف على جلساتنا <ArrowLeft size={16} />
-          </a>
-        </div>
-      </section>
+    <a href="#services" className="under-link">
+      تعرّف على جلساتنا <ArrowLeft size={16} />
+    </a>
+  </div>
+</section>
 
       {/* Services */}
 
